@@ -1,0 +1,23 @@
+[
+  {
+    "id": "tv",
+    "label": "Smart TV",
+    "file": "models/tv.onnx",
+    "size": 640,
+    "color": "#3D6BFF"
+  },
+  {
+    "id": "refrigerator",
+    "label": "Refrigerator",
+    "file": "models/refrigerator.onnx",
+    "size": 640,
+    "color": "#0FB58A"
+  },
+  {
+    "id": "router",
+    "label": "Router",
+    "file": "models/router.onnx",
+    "size": 640,
+    "color": "#FF7A3D"
+  }
+]
